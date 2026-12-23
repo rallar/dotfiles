@@ -1,6 +1,7 @@
 # Vim/Neovim
 *.swp
 *.swo
+*.old
 *~
 tags
 

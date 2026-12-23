@@ -85,3 +85,4 @@ else
   echo "Warning: zsh-autosuggestions not found at $ZSH/zsh-autosuggestions/"
   echo "Install with: git clone https://github.com/zsh-users/zsh-autosuggestions $ZSH/zsh-autosuggestions"
 fi
+export PATH="$HOME/.local/bin:$PATH"
