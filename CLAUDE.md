@@ -7,7 +7,7 @@ Persönliche Dotfiles von Ralf Allar. Ziel: schlanke, konsistente Terminal-Umgeb
 | Datei | Ziel-Pfad (nach Install) | Beschreibung |
 |---|---|---|
 | `vimrc` | `~/.vimrc` | Vim-Config: industry-Colorscheme, 2-Space-Tabs, relative Zeilennummern, persistentes Undo |
-| `init.lua` | `~/.config/nvim/init.lua` (Linux) / `%LOCALAPPDATA%\nvim\init.lua` (Windows) | Neovim-Config in Lua, basiert auf vimrc-Logik |
+| `init.lua` | `~/.config/nvim/init.lua` (Linux) / `%LOCALAPPDATA%\nvim\init.lua` (Windows) | Neovim-Config in Lua, basiert auf vimrc-Logik, ohne LSP |
 | `tmux.conf` | `~/.tmux.conf` | Gruvbox-Statusbar, Maus, vi-Copymodus |
 | `zshrc` | `~/.zshrc` | Zsh: vi-Mode, History-Dedup, case-insensitive Completion, fastfetch beim Session-Start |
 | `bashrc` | `~/.bashrc` | Minimaler Fallback mit vi-Mode |
@@ -16,11 +16,9 @@ Persönliche Dotfiles von Ralf Allar. Ziel: schlanke, konsistente Terminal-Umgeb
 
 ## Neovim (init.lua)
 
-- Erfordert **Neovim 0.11+** (nutzt native LSP-API `vim.lsp.config()` / `vim.lsp.enable()`)
-- **lazy.nvim** wird beim ersten Start automatisch geklont
-- LSP-Server: `clangd` (C/C++), `gopls` (Go), `pyright` (Python), `lua_ls` (Lua)
-- Autocomplete: nvim-cmp mit LSP- und Buffer-Sources
-- Treesitter-Parser-Pfad `/usr/lib/nvim` eingetragen (für Debian/Kali-Pakete)
+- Schlanke Config, spiegelt die Einstellungen der `vimrc`; kein LSP und kein Autocomplete (am 23.03.2026 entfernt, siehe Git-History vor diesem Datum)
+- **lazy.nvim** wird beim ersten Start automatisch geklont (mit Fehlerbehandlung), die Plugin-Liste ist aktuell leer
+- Clipboard (`unnamedplus`) wird erst nach `UIEnter` gesetzt (schnellerer Start); `list` zeigt Tabs und Leerzeichen am Zeilenende
 - Kein `lazy-lock.json` im Repo (in `.gitignore`)
 
 ## Wichtige Konventionen

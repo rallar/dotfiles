@@ -5,7 +5,7 @@ Simple, clean dotfiles for terminal productivity with vim, tmux, and zsh.
 
 ## Features
 
-- **Neovim**: Lua config with native LSP (clangd, gopls, pyright) and autocomplete (nvim-cmp)
+- **Neovim**: Lua config mirroring the vimrc, lazy.nvim bootstrap (no plugins by default)
 - **Vim**: Configuration with syntax highlighting, line numbers, smart indentation
 - **Tmux**: Gruvbox-themed status bar with mouse support and 256-color terminal
 - **Zsh**: Custom prompt, vi-mode, intelligent history management, tab completion caching
@@ -60,7 +60,7 @@ The PowerShell script:
 
 | Tool | Config File | Description |
 |------|-------------|-------------|
-| Neovim | `init.lua` | Lua config, lazy.nvim, native LSP + autocomplete |
+| Neovim | `init.lua` | Lua config, lazy.nvim bootstrap |
 | Vim | `vimrc` | 2-space tabs, UTF-8, industry colorscheme |
 | Tmux | `tmux.conf` | Gruvbox theme, mouse enabled, custom status bar |
 | Zsh | `zshrc` | Vi-mode, smart history, case-insensitive completion |
@@ -69,11 +69,11 @@ The PowerShell script:
 ## Key Features
 
 ### Neovim
-- Lua-based config (init.lua), requires Neovim 0.11+
-- lazy.nvim plugin manager (bootstraps on first start)
-- Native LSP via `vim.lsp.config()` / `vim.lsp.enable()`: clangd (C/C++), gopls (Go), pyright (Python)
-- Autocomplete via nvim-cmp with LSP and buffer sources
-- LSP keymaps: `gd` (definition), `gr` (references), `K` (hover), `<leader>rn` (rename), `<leader>ca` (code action)
+- Lua-based config (init.lua), mirrors the vimrc settings
+- lazy.nvim plugin manager (bootstraps on first start, currently no plugins configured)
+- Clipboard (`unnamedplus`) is set after `UIEnter` to keep startup fast
+- Tabs and trailing spaces are shown (`list`)
+- No LSP / autocomplete configured (removed; see git history before March 2026 for the nvim-cmp + native LSP setup)
 
 ### Vim
 - Relative line numbers
