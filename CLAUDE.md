@@ -17,9 +17,9 @@ Persönliche Dotfiles von Ralf Allar. Ziel: schlanke, konsistente Terminal-Umgeb
 ## Neovim (init.lua)
 
 - Schlanke Config, spiegelt die Einstellungen der `vimrc`; kein LSP und kein Autocomplete (am 23.03.2026 entfernt, siehe Git-History vor diesem Datum)
-- **lazy.nvim** wird beim ersten Start automatisch geklont (mit Fehlerbehandlung), die Plugin-Liste ist aktuell leer
-- Clipboard (`unnamedplus`) wird erst nach `UIEnter` gesetzt (schnellerer Start); `list` zeigt Tabs und Leerzeichen am Zeilenende
-- Kein `lazy-lock.json` im Repo (in `.gitignore`)
+- Keine Plugins: der lazy.nvim-Bootstrap wurde entfernt (siehe Git-History, Commit `f9d9b39`)
+- Jede Code-Zeile hat einen englischen Kommentar, alle in Spalte 111; Optionen mit Neovim-Defaultwert sind auskommentiert
+- Clipboard `unnamedplus`; Autocmds für Yank-Highlight (`TextYankPost`) und Cursor-Position (`BufReadPost`); `list` zeigt Tabs und Leerzeichen am Zeilenende
 
 ## Wichtige Konventionen
 

@@ -5,7 +5,7 @@ Simple, clean dotfiles for terminal productivity with vim, tmux, and zsh.
 
 ## Features
 
-- **Neovim**: Lua config mirroring the vimrc, lazy.nvim bootstrap (no plugins by default)
+- **Neovim**: Plugin-free Lua config mirroring the vimrc (yank highlight, cursor position restore)
 - **Vim**: Configuration with syntax highlighting, line numbers, smart indentation
 - **Tmux**: Gruvbox-themed status bar with mouse support and 256-color terminal
 - **Zsh**: Custom prompt, vi-mode, intelligent history management, tab completion caching
@@ -60,7 +60,7 @@ The PowerShell script:
 
 | Tool | Config File | Description |
 |------|-------------|-------------|
-| Neovim | `init.lua` | Lua config, lazy.nvim bootstrap |
+| Neovim | `init.lua` | Plugin-free Lua config, every line commented |
 | Vim | `vimrc` | 2-space tabs, UTF-8, industry colorscheme |
 | Tmux | `tmux.conf` | Gruvbox theme, mouse enabled, custom status bar |
 | Zsh | `zshrc` | Vi-mode, smart history, case-insensitive completion |
@@ -70,8 +70,8 @@ The PowerShell script:
 
 ### Neovim
 - Lua-based config (init.lua), mirrors the vimrc settings
-- lazy.nvim plugin manager (bootstraps on first start, currently no plugins configured)
-- Clipboard (`unnamedplus`) is set after `UIEnter` to keep startup fast
+- No plugin manager (lazy.nvim bootstrap removed, available in git history)
+- System clipboard (`unnamedplus`), yank highlight, restores last cursor position
 - Tabs and trailing spaces are shown (`list`)
 - No LSP / autocomplete configured (removed; see git history before March 2026 for the nvim-cmp + native LSP setup)
 
